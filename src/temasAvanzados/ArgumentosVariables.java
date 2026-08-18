@@ -1,6 +1,4 @@
-package argumentosVariables;
-
-import java.util.Scanner;
+package temasAvanzados;
 
 public class ArgumentosVariables {
 
